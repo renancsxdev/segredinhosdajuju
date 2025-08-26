@@ -433,30 +433,9 @@ export default function LandingPage() {
               </div>
             </div>
 
-           
+            
 
-            {/* Platform Features */}
-            <div className="mt-20 relative">
-              {/* Background decoration */}
-              <div className="absolute inset-0 bg-gradient-to-r from-rose-50/50 via-purple-50/30 to-blue-50/50 rounded-3xl transform -rotate-1"></div>
-              <div className="absolute inset-0 bg-gradient-to-l from-pink-50/40 via-white/20 to-rose-50/40 rounded-3xl transform rotate-1"></div>
-
-             
-
-                {/* Bottom decorative element */}
-                <div className="flex justify-center mt-12">
-                  <div className="flex space-x-2">
-                    {[...Array(3)].map((_, i) => (
-                      <div
-                        key={i}
-                        className="w-2 h-2 rounded-full bg-gradient-to-r from-rose-400 to-pink-500 animate-pulse"
-                        style={{ animationDelay: `${i * 0.2}s` }}
-                      ></div>
-                    ))}
-                  </div>
-                </div>
-              </div>
-            </div>
+            
 
             {/* Access Details */}
             <div className="mt-16 bg-white rounded-2xl p-8 shadow-xl border-2 border-rose-100">
@@ -595,21 +574,37 @@ export default function LandingPage() {
 
           <div className="container mx-auto px-4 text-center relative z-10">
             <div className="max-w-4xl mx-auto">
-              {/* Urgency Badge */}
-              <div className="mb-8 relative">
-                <Badge className="bg-red-500 text-white border-red-400 text-lg px-8 py-4 rounded-full shadow-2xl animate-pulse">
-                  <Clock className="w-6 h-6 mr-2" />🔥 ÚLTIMAS HORAS - DESCONTO EXPIRA EM BREVE! 🔥
-                </Badge>
-                <div className="absolute inset-0 bg-red-400 rounded-full blur-xl opacity-30 animate-ping"></div>
-              </div>
+              
 
               {/* Main Headline */}
-             
+              <h2 className="text-4xl md:text-5xl font-black mb-8 leading-tight">
+                <span className="bg-gradient-to-r from-yellow-300 via-white to-yellow-300 bg-clip-text text-transparent">
+                  Não Perca Esta Oportunidade Única!
+                </span>
+                <br />
+                <span className="text-white drop-shadow-2xl">Comece Hoje Mesmo! 💕</span>
+              </h2>
 
+              
+
+              {/* Price Display */}
+              <div className="relative mb-10">
+                <div className="bg-gradient-to-r from-yellow-400 to-orange-400 rounded-3xl p-8 shadow-2xl border-4 border-white/30 transform hover:scale-105 transition-all duration-300">
+                  <div className="flex items-center justify-center mb-4">
+                    <div className="text-2xl md:text-3xl font-bold text-gray-800 line-through opacity-70 mr-4">
+                      R$ 297,00
+                    </div>
+                    <Badge className="bg-red-500 text-white px-4 py-2 text-lg font-bold animate-bounce">94% OFF</Badge>
+                  </div>
+                  <div className="text-6xl md:text-8xl font-black text-gray-800 mb-4 drop-shadow-lg">R$ 17,90</div>
+                  <p className="text-gray-700 font-semibold text-lg">💳 12x de R$ 1,49 no cartão | À vista no PIX</p>
+                </div>
+                <div className="absolute inset-0 bg-gradient-to-r from-yellow-400 to-orange-400 rounded-3xl blur-2xl opacity-30 -z-10"></div>
+              </div>
               {/* Value Proposition */}
               <div className="bg-white/10 backdrop-blur-sm rounded-3xl p-8 mb-8 border-2 border-white/30 shadow-2xl">
                 <p className="text-xl md:text-2xl mb-6 font-semibold leading-relaxed">
-                  Por apenas <span className="text-yellow-300 font-bold text-3xl">R$ 17,90</span> você terá acesso a:
+                  Você terá acesso a:
                 </p>
 
                 <div className="grid md:grid-cols-2 gap-6 text-left">
@@ -642,21 +637,6 @@ export default function LandingPage() {
                     </div>
                   </div>
                 </div>
-              </div>
-
-              {/* Price Display */}
-              <div className="relative mb-10">
-                <div className="bg-gradient-to-r from-yellow-400 to-orange-400 rounded-3xl p-8 shadow-2xl border-4 border-white/30 transform hover:scale-105 transition-all duration-300">
-                  <div className="flex items-center justify-center mb-4">
-                    <div className="text-2xl md:text-3xl font-bold text-gray-800 line-through opacity-70 mr-4">
-                      R$ 297,00
-                    </div>
-                    <Badge className="bg-red-500 text-white px-4 py-2 text-lg font-bold animate-bounce">94% OFF</Badge>
-                  </div>
-                  <div className="text-6xl md:text-8xl font-black text-gray-800 mb-4 drop-shadow-lg">R$ 17,90</div>
-                  <p className="text-gray-700 font-semibold text-lg">💳 12x de R$ 1,49 no cartão | À vista no PIX</p>
-                </div>
-                <div className="absolute inset-0 bg-gradient-to-r from-yellow-400 to-orange-400 rounded-3xl blur-2xl opacity-30 -z-10"></div>
               </div>
 
               {/* CTA Button */}
