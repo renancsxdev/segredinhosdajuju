@@ -433,61 +433,7 @@ export default function LandingPage() {
               </div>
             </div>
 
-            {/* Bonus Section */}
-            <div className="bg-gradient-to-r from-gold/10 to-yellow-50 rounded-2xl p-8 border-2 border-gold/20">
-              <div className="text-center mb-8">
-                <Badge className="bg-gold text-white text-lg px-6 py-2 mb-4">
-                  <Gift className="w-5 h-5 mr-2" />
-                  BÔNUS ESPECIAIS
-                </Badge>
-                <h3 className="text-2xl font-bold text-gray-800">🎉 Bônus de Inverno Exclusivos</h3>
-                <p className="text-gray-600 mt-2">
-                  Além das receitas com frutas, você ganha acesso a estas delícias especiais para os dias frios!
-                </p>
-              </div>
-
-              <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
-                {[
-                  {
-                    image:
-                      "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image.png-uvd35AtnzWj6l9Y0exN7Kq2bn95YWS.jpeg",
-                    title: "Panquecas de Chocolate Premium",
-                    desc: "Panquecas fofas e irresistíveis com cobertura de chocolate especial, perfeitas para os dias frios de inverno",
-                    badge: "BÔNUS DE INVERNO 1",
-                  },
-                  {
-                    image:
-                      "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-4VysYeBfbRHkWxCcLMBRAH27WX8fwN.png",
-                    title: "Sopa Fitness Nutritiva",
-                    desc: "Sopa saudável e reconfortante com vegetais frescos e proteínas, ideal para manter a forma no inverno",
-                    badge: "BÔNUS DE INVERNO 2",
-                  },
-                ].map((item, index) => (
-                  <Card
-                    key={index}
-                    className="group hover:shadow-xl transition-all duration-300 border-2 border-gold/30 hover:border-gold overflow-hidden"
-                  >
-                    <CardContent className="p-0">
-                      <div className="relative">
-                        <div className="relative h-48 overflow-hidden">
-                          <Image
-                            src={item.image || "/placeholder.svg"}
-                            alt={item.title}
-                            fill
-                            className="object-cover group-hover:scale-105 transition-transform duration-300"
-                          />
-                        </div>
-                        <Badge className="absolute top-4 right-4 bg-gold text-white">{item.badge}</Badge>
-                      </div>
-                      <div className="p-6 text-center">
-                        <h3 className="font-bold text-lg text-gray-800 mb-3">{item.title}</h3>
-                        <p className="text-gray-600 text-sm leading-relaxed">{item.desc}</p>
-                      </div>
-                    </CardContent>
-                  </Card>
-                ))}
-              </div>
-            </div>
+           
 
             {/* Platform Features */}
             <div className="mt-20 relative">
@@ -495,85 +441,7 @@ export default function LandingPage() {
               <div className="absolute inset-0 bg-gradient-to-r from-rose-50/50 via-purple-50/30 to-blue-50/50 rounded-3xl transform -rotate-1"></div>
               <div className="absolute inset-0 bg-gradient-to-l from-pink-50/40 via-white/20 to-rose-50/40 rounded-3xl transform rotate-1"></div>
 
-              <div className="relative bg-white/80 backdrop-blur-sm rounded-3xl p-12 shadow-2xl border border-rose-100/50">
-                <div className="text-center mb-12">
-                  <Badge className="bg-gradient-to-r from-rose-500 to-pink-500 text-white text-sm px-6 py-2 mb-4">
-                    <Sparkles className="w-4 h-4 mr-2" />
-                    PLATAFORMA PREMIUM
-                  </Badge>
-                  <h3 className="text-3xl font-bold text-gray-800 mb-4">Tecnologia de Ponta para Seu Sucesso</h3>
-                  <p className="text-gray-600 max-w-2xl mx-auto">
-                    Uma experiência digital única, pensada nos mínimos detalhes para facilitar seu aprendizado e
-                    maximizar seus resultados
-                  </p>
-                </div>
-
-                <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
-                  {[
-                    {
-                      icon: <BookOpen className="w-10 h-10" />,
-                      title: "Interface Intuitiva",
-                      desc: "Design moderno e responsivo com navegação simplificada. Todas as receitas organizadas por categorias e níveis de dificuldade",
-                      color: "from-rose-500 to-pink-600",
-                      bgColor: "from-rose-50 to-pink-50",
-                    },
-                    {
-                      icon: <Instagram className="w-10 h-10" />,
-                      title: "Galeria Profissional",
-                      desc: "Fotos em alta resolução com múltiplos ângulos, vídeos demonstrativos e dicas visuais para resultados perfeitos",
-                      color: "from-purple-500 to-pink-600",
-                      bgColor: "from-purple-50 to-pink-50",
-                    },
-                    {
-                      icon: <FileText className="w-10 h-10" />,
-                      title: "Guias Completos",
-                      desc: "Instruções detalhadas com timer integrado, calculadora de ingredientes e sistema de notas pessoais",
-                      color: "from-emerald-500 to-teal-600",
-                      bgColor: "from-emerald-50 to-teal-50",
-                    },
-                  ].map((item, index) => (
-                    <div key={index} className="group relative overflow-hidden">
-                      {/* Card background with gradient */}
-                      <div
-                        className={`absolute inset-0 bg-gradient-to-br ${item.bgColor} rounded-2xl transform transition-transform duration-500 group-hover:scale-105`}
-                      ></div>
-
-                      {/* Card content */}
-                      <div className="relative p-8 h-full flex flex-col">
-                        {/* Icon container with floating effect */}
-                        <div className="relative mb-6">
-                          <div
-                            className={`inline-flex p-4 rounded-2xl bg-gradient-to-r ${item.color} text-white shadow-lg transform transition-all duration-500 group-hover:scale-110 group-hover:-translate-y-2`}
-                          >
-                            {item.icon}
-                          </div>
-                          {/* Glow effect */}
-                          <div
-                            className={`absolute inset-0 bg-gradient-to-r ${item.color} rounded-2xl blur-xl opacity-0 group-hover:opacity-30 transition-opacity duration-500`}
-                          ></div>
-                        </div>
-
-                        <h4 className="font-bold text-xl text-gray-800 mb-4 group-hover:text-gray-900 transition-colors">
-                          {item.title}
-                        </h4>
-
-                        <p className="text-gray-600 leading-relaxed flex-grow group-hover:text-gray-700 transition-colors">
-                          {item.desc}
-                        </p>
-
-                        {/* Decorative elements */}
-                        <div className="absolute top-4 right-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                          <Sparkles className="w-5 h-5 text-rose-300" />
-                        </div>
-
-                        {/* Bottom accent line */}
-                        <div
-                          className={`absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r ${item.color} transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 rounded-b-2xl`}
-                        ></div>
-                      </div>
-                    </div>
-                  ))}
-                </div>
+             
 
                 {/* Bottom decorative element */}
                 <div className="flex justify-center mt-12">
@@ -736,13 +604,7 @@ export default function LandingPage() {
               </div>
 
               {/* Main Headline */}
-              <h2 className="text-4xl md:text-5xl font-black mb-8 leading-tight">
-                <span className="bg-gradient-to-r from-yellow-300 via-white to-yellow-300 bg-clip-text text-transparent">
-                  Não Perca Esta Oportunidade Única!
-                </span>
-                <br />
-                <span className="text-white drop-shadow-2xl">Comece Hoje Mesmo! 💕</span>
-              </h2>
+             
 
               {/* Value Proposition */}
               <div className="bg-white/10 backdrop-blur-sm rounded-3xl p-8 mb-8 border-2 border-white/30 shadow-2xl">
