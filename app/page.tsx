@@ -196,13 +196,15 @@ export default function LandingPage() {
               </p>
 
               <Button
-                size="lg"
-                className="bg-gradient-to-r from-rose-400 to-pink-500 hover:from-rose-500 hover:to-pink-600 text-white px-10 py-5 text-xl rounded-full shadow-xl hover:shadow-2xl transform hover:scale-105 transition-all duration-300"
-                onClick={() => scrollToSection("final-cta")}
-              >
-                <Heart className="w-6 h-6 mr-3 fill-current" />
-                Quero as Receitas!
-              </Button>
+  size="lg"
+  className="bg-gradient-to-r from-rose-400 to-pink-500 hover:from-rose-500 hover:to-pink-600 text-white px-10 py-5 text-xl rounded-full shadow-xl hover:shadow-2xl transform hover:scale-105 transition-all duration-300"
+  asChild
+>
+  <a href="https://pay.kirvano.com/ae57fd24-7b1a-4f9e-998f-ef908c7c47d7" target="_blank" rel="noopener noreferrer">
+    <Heart className="w-6 h-6 mr-3 fill-current" />
+    Quero as Receitas!
+  </a>
+</Button>
             </div>
           </div>
         </section>
@@ -641,19 +643,22 @@ export default function LandingPage() {
 
               {/* CTA Button */}
               <div className="relative mb-8">
-                <Button
-                  size="lg"
-                  className="bg-gradient-to-r from-emerald-500 to-green-600 hover:from-emerald-600 hover:to-green-700 text-white px-8 md:px-16 py-6 md:py-8 text-lg md:text-2xl lg:text-3xl rounded-full shadow-2xl hover:shadow-3xl transform hover:scale-110 transition-all duration-300 font-black border-4 border-white/30 relative overflow-hidden w-full max-w-md mx-auto"
-                >
-                  <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/20 to-transparent animate-shimmer"></div>
-                  <div className="relative flex items-center justify-center">
-                    <Heart className="w-6 h-6 md:w-8 md:h-8 mr-2 md:mr-4 fill-current animate-pulse" />
-                    <span className="text-center">🚀 QUERO COMEÇAR AGORA!</span>
-                    <Sparkles className="w-6 h-6 md:w-8 md:h-8 ml-2 md:ml-4 animate-spin" />
-                  </div>
-                </Button>
-                <div className="absolute inset-0 bg-gradient-to-r from-emerald-400 to-green-500 rounded-full blur-xl opacity-50 animate-pulse -z-10"></div>
-              </div>
+  <Button
+    size="lg"
+    className="bg-gradient-to-r from-emerald-500 to-green-600 hover:from-emerald-600 hover:to-green-700 text-white px-8 md:px-16 py-6 md:py-8 text-lg md:text-2xl lg:text-3xl rounded-full shadow-2xl hover:shadow-3xl transform hover:scale-110 transition-all duration-300 font-black border-4 border-white/30 relative overflow-hidden w-full max-w-md mx-auto"
+    asChild
+  >
+    <a href="https://pay.kirvano.com/ae57fd24-7b1a-4f9e-998f-ef908c7c47d7" target="_blank" rel="noopener noreferrer">
+      <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/20 to-transparent animate-shimmer"></div>
+      <div className="relative flex items-center justify-center">
+        <Heart className="w-6 h-6 md:w-8 md:h-8 mr-2 md:mr-4 fill-current animate-pulse" />
+        <span className="text-center">🚀 QUERO COMEÇAR AGORA!</span>
+        <Sparkles className="w-6 h-6 md:w-8 md:h-8 ml-2 md:ml-4 animate-spin" />
+      </div>
+    </a>
+  </Button>
+  <div className="absolute inset-0 bg-gradient-to-r from-emerald-400 to-green-500 rounded-full blur-xl opacity-50 animate-pulse -z-10"></div>
+</div>
 
               {/* Trust Signals */}
               <div className="grid md:grid-cols-3 gap-6 mb-8 text-sm">
